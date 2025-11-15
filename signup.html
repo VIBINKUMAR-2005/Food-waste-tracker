@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Food Tracer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Food Tracer</div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about-us" class="nav-link">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#feature" class="nav-link">Feature</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#workflow" class="nav-link">Workflow</a>
+                </li>
+                <li class="nav-item">
+                    <a href="signin.html" class="nav-link">Sign in</a>
+                </li>
+                <li class="nav-item">
+                    <a href="signup.html" class="nav-link active">Sign up</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="signin-container">
+        <div class="signin-wrapper">
+            <div class="signin-form-container">
+                <h2>Sign Up</h2>
+                <p class="subtitle">Create your account and join the Food Tracer community!</p>
+                
+                <form class="signin-form" id="signupForm">
+                    <div class="form-group">
+                        <label for="fullname">Full Name</label>
+                        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" placeholder="Create a password" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="confirm-password">Confirm Password</label>
+                        <input type="password" id="confirm-password" name="confirm-password" placeholder="Confirm your password" required>
+                    </div>
+                    
+                    <div class="form-options">
+                        <label class="remember-me">
+                            <input type="checkbox" name="terms" required>
+                            <span>I agree to the <a href="#terms" style="color: #15e7dc;">Terms & Conditions</a></span>
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="signin-btn">Sign Up</button>
+                    
+                    <p class="signup-link">
+                        Already have an account? <a href="signin.html">Sign in here</a>
+                    </p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+    <script>
+        document.getElementById('signupForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const password = document.getElementById('password').value;
+            const confirmPassword = document.getElementById('confirm-password').value;
+            
+            if (password !== confirmPassword) {
+                alert('Passwords do not match! Please try again.');
+                return;
+            }
+            
+            if (password.length < 8) {
+                alert('Password must be at least 8 characters long!');
+                return;
+            }
+            
+            alert('Account created successfully! Welcome to Food Tracer!');
+        });
+    </script>
+</body>
+</html>
+
+
+
+

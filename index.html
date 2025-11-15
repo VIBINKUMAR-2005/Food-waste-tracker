@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Tracer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" style="background:#000e06; padding:15px;">
+        <div class="nav-container" style="display:flex; justify-content:space-between; align-items:center;">
+            <div class="nav-logo" style="font-size:22px; font-weight:bold; color:white;">Food Tracer</div>
+
+            <ul class="nav-menu" style="list-style:none; display:flex; gap:25px; margin:0; padding:0;">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#about-us" class="nav-link">About Us</a></li>
+                <li class="nav-item"><a href="#feature" class="nav-link">Feature</a></li>
+                <li class="nav-item"><a href="#workflow" class="nav-link">Workflow</a></li>
+                <li class="nav-item"><a href="signin.html" class="nav-link">Sign in</a></li>
+                <li class="nav-item"><a href="signup.html" class="nav-link">Sign up</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- CENTER BOX -->
+    <div style="
+        width:80%;
+        max-width:950px;
+        margin:50px auto;
+        padding:30px;
+        background:white;
+        border-radius:25px;
+        box-shadow:0 4px 15px rgba(0,0,0,0.15);
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        gap:20px;
+    ">
+
+        <!-- TEXT (LEFT SIDE) -->
+        <div class="about-text"style="flex:2;">
+            <h2 style="font-size:28px; margin-bottom:10px;">Food Tracer System</h2>
+
+            <p style="font-size:17px; line-height:1.6;">
+                Our Food Tracer helps detect food spoilage, monitor freshness,
+                and reduce unnecessary food waste using advanced technology.
+                Stay healthier by consuming only safe and fresh food with
+                real-time monitoring and alerts.
+            </p>
+
+            <button class="explore-btn" style="
+                padding:12px 25px;
+                background: #15e7dc;
+                color:white;
+                border:none;
+                border-radius:10px;
+                font-size:16px;
+                cursor:pointer;
+                margin-top:10px;
+
+                transition: transform 0.4s ease;
+                
+            ">
+                Explore More
+            </button>
+        </div>
+
+        <!-- IMAGE (RIGHT SIDE) -->
+        <div style="flex:1; text-align:right;">
+            <img src="./image3.webp"
+                 style="width:240px; height:240px; object-fit:cover; border-radius:15px;">
+        </div>
+
+    </div>
+
+</body>
+</html>
